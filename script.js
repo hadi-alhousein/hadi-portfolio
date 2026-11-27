@@ -35,8 +35,7 @@ const s = (en, ar = en) => ({ en, ar });
 const SKILLS = [
   { g: s('Video Editing', 'مونتاج الفيديو'), i: [s('Adobe Premiere Pro 2025'), s('Podcast Editing', 'مونتاج البودكاست'), s('Reels & Shorts', 'ريلز وشورتس'), s('YouTube Video Editing', 'مونتاج فيديوهات يوتيوب'), s('Talking-Head Videos', 'فيديوهات المتحدث المباشر')] },
   { g: s('Post-Production', 'ما بعد الإنتاج'), i: [s('Captions and Subtitles', 'الكابشن والترجمة'), s('B-roll Integration', 'دمج لقطات B-roll'), s('Basic Audio Editing', 'تحرير صوتي أساسي'), s('Basic Color Correction', 'تصحيح ألوان أساسي')] },
-  { g: s('Motion & Design', 'الموشن والتصميم'), i: [s('Adobe After Effects (Basic Knowledge)', 'Adobe After Effects (معرفة أساسية)')] },
-  { g: s('Technical Skills', 'المهارات التقنية'), i: [s('C++ (Currently Learning)', 'C++ (قيد التعلّم)'), s('MATLAB'), s('Microsoft Office'), s('ICDL Certificate', 'شهادة ICDL')] }
+  { g: s('Motion & Design', 'الموشن والتصميم'), i: [s('Adobe After Effects (Basic Knowledge)', 'Adobe After Effects (معرفة أساسية)')] }
 ];
 
 /* EDIT HERE — TEXT (every element with data-i18n="key" reads from here) */

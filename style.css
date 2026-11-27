@@ -1,7 +1,7 @@
 /* ===== Tokens ===== */
 :root{--bg:#171717;--bg2:#242424;--tx:#F3EEE3;--mu:#A69E91;--ac:#E89A67;--ai:#E89A67;--ln:rgba(243,238,227,.14);
 --fd:'Fraunces',Georgia,serif;--fb:'Manrope',system-ui,sans-serif;color-scheme:dark}
-[data-theme=light]{--bg:#F3EEE3;--bg2:#E8E0CF;--tx:#171717;--mu:#6A6358;--ai:#A4501C;--ln:rgba(23,23,23,.16);color-scheme:light}
+[data-theme=light]{--bg:#EBE1CC;--bg2:#DFD3BA;--tx:#171717;--mu:#645C4F;--ai:#9C4A18;--ln:rgba(23,23,23,.18);color-scheme:light}
 html[lang=ar]{--fd:'Cairo',sans-serif;--fb:'Cairo',system-ui,sans-serif}
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -145,7 +145,7 @@ dialog::backdrop{background:rgba(10,10,10,.82)}
 .clist a{font:400 clamp(1.1rem,2.4vw,1.5rem) var(--fd);text-decoration:none;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere;transition:color .2s}
 .clist a:hover{color:var(--ai)}
 .qr{margin:0;justify-self:center;text-align:center}
-.qr img{display:block;width:min(220px,60vw);height:auto;background:#fff;padding:14px;border-radius:14px;border:1px solid var(--ln);box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
+.qr img{display:block;width:min(220px,60vw);height:auto;background:#F5EFE1;padding:14px;border-radius:14px;border:1px solid var(--ln);box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
 .qr figcaption{margin-top:1rem;color:var(--mu);font-size:.9rem}
 .qr a{display:block;border-radius:14px;transition:transform .25s}.qr a:hover{transform:translateY(-4px)}.qr a:hover img{border-color:var(--ac)}
 @media(min-width:900px){.contact-grid{grid-template-columns:1.3fr .7fr}}
@@ -159,6 +159,6 @@ dialog::backdrop{background:rgba(10,10,10,.82)}
 .clist a:hover{color:var(--ai)}
 .qr{margin:0;justify-self:center;text-align:center}
 .qr a{display:block;border-radius:14px;transition:transform .25s}.qr a:hover{transform:translateY(-4px)}.qr a:hover img{border-color:var(--ac)}
-.qr img{display:block;width:min(220px,60vw);height:auto;background:#fff;padding:14px;border-radius:14px;border:1px solid var(--ln);box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
+.qr img{display:block;width:min(220px,60vw);height:auto;background:#F5EFE1;padding:14px;border-radius:14px;border:1px solid var(--ln);box-shadow:0 18px 40px -22px rgba(0,0,0,.55)}
 .qr figcaption{margin-top:1rem;color:var(--mu);font-size:.9rem}
 @media(min-width:900px){.contact-grid{grid-template-columns:1.3fr .7fr}}
